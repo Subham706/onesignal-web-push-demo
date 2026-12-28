@@ -44,6 +44,19 @@
         }
     </style>
 
+<!-- OneSignal SDK -->
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+    window.OneSignalDeferred = window.OneSignalDeferred || [];
+
+    OneSignalDeferred.push(async function(OneSignal) {
+        await OneSignal.init({
+            appId: "016b7ca2-7950-4c2d-aefe-4b3fd8b394a3",
+        });
+    });
+</script>
+
+    
 </head>
 
 <body>
